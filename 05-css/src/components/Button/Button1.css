@@ -1,0 +1,13 @@
+.Button {
+  background-color: white;
+  color: blue;
+  border: 2px solid blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.Button:hover {
+  background-color: blue;
+  color: white;
+}
